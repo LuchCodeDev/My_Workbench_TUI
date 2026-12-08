@@ -52,4 +52,7 @@ Dónde va cada cosa nueva:
 - **Una pantalla, botón o atajo** → `ui/`; la pantalla llama al servicio dentro de un `@work(thread=True)`.
 - **Un valor por defecto o constante** → `config/settings.py`.
 
+## Pruebas
 
+`python -m pytest tests` (o `python tests/test_app.py`) recorre toda la app con un
+MySQL simulado: conexión, árbol, consultas, editor de estructura y reconexión.
