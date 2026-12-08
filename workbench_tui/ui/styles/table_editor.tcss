@@ -1,0 +1,13 @@
+TableEditorScreen { align: center middle; }
+#te-box {
+    background: $surface; border: thick $success;
+    padding: 1 2; width: 94; height: 30;
+}
+#te-title { text-align: center; text-style: bold; color: $success; margin-bottom: 1; }
+#te-table { height: 1fr; }
+#te-toolbar { height: 3; layout: horizontal; margin-top: 1; }
+#btn-add-col  { background: $success;          color: $background; border: none; margin-right: 1; width: 20; }
+#btn-edit-col { background: $warning;          color: $background; border: none; margin-right: 1; width: 20; }
+#btn-del-col  { background: $error;            color: $background; border: none; margin-right: 1; width: 22; }
+#btn-te-close { background: $surface-darken-1; border: none;                     width: 14; }
+#te-status    { color: $text-muted; height: 1; margin-top: 1; }

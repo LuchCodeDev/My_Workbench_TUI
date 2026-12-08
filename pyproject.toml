@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workbench-tui"
+version = "0.1.0"
+description = "Workbench de MySQL en la terminal (Textual)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["textual>=0.80", "mysql-connector-python>=8.0"]
+
+[project.scripts]
+workbench-tui = "workbench_tui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["workbench_tui*"]
+
+[tool.setuptools.package-data]
+"workbench_tui.ui" = ["styles/*.tcss"]

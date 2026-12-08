@@ -1,0 +1,13 @@
+ColumnEditScreen { align: center middle; }
+#col-box {
+    background: $surface; border: thick $warning;
+    padding: 1 2; width: 64; height: auto;
+}
+#col-title { text-align: center; text-style: bold; color: $warning; margin-bottom: 1; }
+.lbl { margin-top: 1; color: $text-muted; }
+#flags { layout: horizontal; height: 3; margin-top: 1; }
+.flbl { width: 20; color: $text-muted; content-align: left middle; }
+#col-btns { margin-top: 2; align: center middle; height: 3; }
+#btn-apply   { background: $success; color: $background; border: none; width: 16; margin-right: 2; }
+#btn-ccancel { background: $error;   color: $background; border: none; width: 16; }
+#col-error   { color: $error; height: 1; margin-top: 1; text-align: center; }

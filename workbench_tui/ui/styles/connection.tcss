@@ -1,0 +1,11 @@
+ConnectionScreen { align: center middle; }
+#conn-box {
+    background: $surface; border: thick $primary;
+    padding: 1 2; width: 60; height: auto;
+}
+#conn-title { text-align: center; text-style: bold; color: $primary; margin-bottom: 1; }
+.lbl { margin-top: 1; color: $text-muted; }
+#btn-row { margin-top: 2; align: center middle; height: 3; }
+#btn-connect { background: $primary; color: $background; border: none; width: 16; margin-right: 2; }
+#btn-cancel  { background: $error;   color: $background; border: none; width: 16; }
+#conn-error  { color: $error; text-align: center; height: 2; margin-top: 1; }

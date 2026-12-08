@@ -1,0 +1,57 @@
+MainScreen { layout: vertical; }
+
+#top-bar {
+    height: 1; background: $primary;
+    color: $background; padding: 0 1; layout: horizontal;
+}
+#conn-info { width: 1fr; color: $background; text-style: bold; }
+#db-label  { width: auto; color: $background; text-align: right; }
+
+#main-layout { layout: horizontal; height: 1fr; }
+
+#sidebar {
+    width: 28; min-width: 22; background: $surface;
+    border-right: solid $primary-darken-2; layout: vertical;
+}
+#sidebar-header {
+    height: 1; background: $primary-darken-2;
+    color: $background; layout: horizontal; padding: 0 1;
+}
+#sidebar-title { width: 1fr; text-style: bold; content-align: left middle; }
+#btn-reload {
+    width: 4; height: 1; min-width: 4;
+    background: $primary-darken-1; color: $background; border: none;
+}
+#db-tree   { height: 1fr; scrollbar-size: 1 1; }
+#tree-hint {
+    height: 1; background: $surface-darken-1;
+    color: $text-muted; padding: 0 1; text-align: center;
+}
+
+#work-area { width: 1fr; layout: vertical; }
+
+#editor-container { height: 12; border-bottom: solid $primary-darken-2; }
+#sql-editor { height: 1fr; border: none; }
+#editor-toolbar {
+    height: 1; background: $surface;
+    layout: horizontal; padding: 0 1;
+}
+#run-btn   { height:1; min-width:14; background:$success; color:$background; border:none; margin-right:1; }
+#clear-btn { height:1; min-width:10; background:$surface-darken-1; border:none; margin-right:1; }
+#help-btn  { height:1; min-width:12; background:$accent; color:$background; border:none; }
+#limit-lbl { height:1; color:$text-muted; padding:0 1; content-align:center middle; width:1fr; }
+
+#results-area { height: 1fr; layout: vertical; }
+#results-tabs { height: 1fr; }
+#result-table { height: 1fr; }
+#messages-log { height:1fr; background:$background; color:$text; padding:1 2; overflow-y:auto; }
+
+#status-bar {
+    height: 1; background: $surface-darken-1;
+    layout: horizontal; padding: 0 2;
+}
+#status-msg { width:1fr; color:$text-muted; content-align:left middle; }
+#row-count  { width: auto; color:$success; content-align:right middle; }
+
+#loading { layer:above; align:center middle; background:$background 70%; display:none; }
+#loading.visible { display:block; }
